@@ -1,0 +1,83 @@
+/* =========================
+   TÍTULO
+   ========================= */
+.titulo {
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+/* =========================
+   CONTAINER
+   ========================= */
+.contato {
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+
+/* =========================
+   FORMULÁRIO
+   ========================= */
+form {
+    background-color: #111;
+    padding: 30px;
+    border-radius: 12px;
+    width: 350px;
+
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+}
+
+
+/* título interno */
+form h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+/* labels */
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+
+/* inputs */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+
+    border-radius: 6px;
+    border: none;
+
+    background-color: #1e293b;
+    color: white;
+}
+
+
+/* foco */
+input:focus, textarea:focus {
+    outline: 2px solid #7c3aed;
+}
+
+
+/* botão */
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+
+    background-color: #7c3aed;
+    border: none;
+    border-radius: 6px;
+
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #6d28d9;
+}

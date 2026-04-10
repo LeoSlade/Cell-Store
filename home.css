@@ -1,0 +1,132 @@
+/* =========================
+   HERO PRINCIPAL (APPLE LEVEL)
+   ========================= */
+.hero-apple {
+    padding: 160px 20px;
+    text-align: center;
+    background-color: #000;
+}
+
+/* título gigante estilo Apple */
+.hero-apple h2 {
+    font-size: 72px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* subtítulo suave */
+.sub {
+    font-size: 26px;
+    color: #888;
+    margin-bottom: 50px;
+}
+
+/* imagem principal grande */
+.hero-apple img {
+    width: 500px;
+    margin: 50px auto;
+    transition: 0.4s;
+}
+
+/* leve interação */
+.hero-apple img:hover {
+    transform: scale(1.05);
+}
+
+/* botão premium */
+.hero-apple button {
+    font-size: 18px;
+    padding: 14px 30px;
+}
+
+
+/* =========================
+   SEÇÕES (APPLE STYLE REAL)
+   ========================= */
+.highlight {
+    padding: 200px 20px;
+    text-align: center;
+    background-color: #111;
+}
+
+/* alternância de fundo */
+.highlight.dark {
+    background-color: #000;
+}
+
+/* título forte */
+.highlight h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+/* texto elegante */
+.highlight p {
+    font-size: 20px;
+    color: #aaa;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   ESPAÇAMENTO ENTRE SEÇÕES
+   ========================= */
+section {
+    margin-bottom: 40px;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+   ========================= */
+
+/* tablet */
+@media (max-width: 768px) {
+    .hero-apple h2 {
+        font-size: 48px;
+    }
+
+    .sub {
+        font-size: 20px;
+    }
+
+    .hero-apple img {
+        width: 320px;
+    }
+
+    .highlight h2 {
+        font-size: 36px;
+    }
+}
+
+/* celular */
+@media (max-width: 480px) {
+    .hero-apple {
+        padding: 100px 15px;
+    }
+
+    .hero-apple h2 {
+        font-size: 32px;
+    }
+
+    .sub {
+        font-size: 18px;
+    }
+
+    .hero-apple img {
+        width: 240px;
+    }
+
+    .highlight {
+        padding: 120px 15px;
+    }
+
+    .highlight h2 {
+        font-size: 26px;
+    }
+
+    .highlight p {
+        font-size: 16px;
+    }
+}
