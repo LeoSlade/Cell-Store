@@ -1,79 +1,80 @@
 /* =========================
-   HERO PRINCIPAL (APPLE LEVEL)
+   HERO COM FUNDO (NÍVEL PREMIUM)
    ========================= */
-.hero-apple {
-    padding: 160px 20px;
-    text-align: center;
+
+.hero {
+    height: 100vh;
+
+    /* imagem de fundo */
+    background: url("imagens/sladeone.png") no-repeat center;
+    background-size: contain;
     background-color: #000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
 }
 
-/* título gigante estilo Apple */
-.hero-apple h2 {
-    font-size: 72px;
-    font-weight: bold;
+/* camada escura */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+/* conteúdo */
+.hero-content {
+    position: relative;
+    text-align: center;
+    max-width: 600px;
+    padding: 20px;
+}
+
+/* título */
+.hero h2 {
+    font-size: 64px;
     margin-bottom: 10px;
 }
 
-/* subtítulo suave */
+/* subtítulo */
 .sub {
-    font-size: 26px;
-    color: #888;
-    margin-bottom: 50px;
-}
-
-/* imagem principal grande */
-.hero-apple img {
-    width: 500px;
-    margin: 50px auto;
-    transition: 0.4s;
-}
-
-/* leve interação */
-.hero-apple img:hover {
-    transform: scale(1.05);
-}
-
-/* botão premium */
-.hero-apple button {
-    font-size: 18px;
-    padding: 14px 30px;
-}
-
-
-/* =========================
-   SEÇÕES (APPLE STYLE REAL)
-   ========================= */
-.highlight {
-    padding: 200px 20px;
-    text-align: center;
-    background-color: #111;
-}
-
-/* alternância de fundo */
-.highlight.dark {
-    background-color: #000;
-}
-
-/* título forte */
-.highlight h2 {
-    font-size: 48px;
+    font-size: 22px;
+    color: #aaa;
     margin-bottom: 20px;
 }
 
-/* texto elegante */
-.highlight p {
-    font-size: 20px;
-    color: #aaa;
-    max-width: 700px;
-    margin: 0 auto;
+/* descrição */
+.desc {
+    font-size: 18px;
+    color: #ccc;
+    margin-bottom: 25px;
 }
 
+/* specs */
+.specs {
+    font-size: 16px;
+    color: #aaa;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
 
-/* =========================
-   ESPAÇAMENTO ENTRE SEÇÕES
-   ========================= */
-section {
-    margin-bottom: 40px;
+/* botão */
+.hero button {
+    padding: 14px 30px;
+    background: linear-gradient(45deg, #7c3aed, #a855f7);
+    border: none;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    transform: scale(1.08);
 }
 
 
@@ -81,52 +82,26 @@ section {
    RESPONSIVIDADE
    ========================= */
 
-/* tablet */
 @media (max-width: 768px) {
-    .hero-apple h2 {
-        font-size: 48px;
+    .hero h2 {
+        font-size: 42px;
     }
 
-    .sub {
-        font-size: 20px;
-    }
-
-    .hero-apple img {
-        width: 320px;
-    }
-
-    .highlight h2 {
-        font-size: 36px;
+    .hero {
+        background-size: cover;
     }
 }
 
-/* celular */
 @media (max-width: 480px) {
-    .hero-apple {
-        padding: 100px 15px;
-    }
-
-    .hero-apple h2 {
-        font-size: 32px;
+    .hero h2 {
+        font-size: 30px;
     }
 
     .sub {
         font-size: 18px;
     }
 
-    .hero-apple img {
-        width: 240px;
-    }
-
-    .highlight {
-        padding: 120px 15px;
-    }
-
-    .highlight h2 {
-        font-size: 26px;
-    }
-
-    .highlight p {
+    .desc {
         font-size: 16px;
     }
 }

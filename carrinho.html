@@ -1,47 +1,56 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Carrinho - Slade Cell</title>
+
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="carrinho.css">
 </head>
+
 <body>
 
 <header>
+
     <h1>Slade Cell</h1>
+
     <nav>
         <a href="sladevendas.html">Início</a>
         <a href="produtos.html">Produtos</a>
         <a href="contato.html">Contato</a>
         <a href="carrinho.html">Carrinho</a>
     </nav>
+
 </header>
 
-<h2 style="text-align: center; margin-top: 20px;">
+<h2 class="titulo-carrinho">
     🛒 Seu Carrinho
 </h2>
 
-<section class="carrinho">
-    
-    <div class="item">
-        <h3>Samsung Galaxy S26</h3>
-        <p>R$6.749,10</p>
-    </div>
-
-    <div class="item">
-        <h3>iPhone 17</h3>
-        <p>R$7.999,99</p>
-    </div>
+<section class="carrinho" id="listaCarrinho">
 
 </section>
 
-<h2 style="text-align: center;">
-    Total: R$14.749,09
+<h2 id="totalCarrinho">
+    Total: R$ 0,00
 </h2>
 
+<div class="acoesCarrinho">
 
+    <button id="limparCarrinho" class="btn-limpar">
+        🗑 Limpar Carrinho
+    </button>
+
+    <button id="finalizarCompra" class="btn-finalizar">
+        ✅ Finalizar Compra
+    </button>
+
+</div>
 
 <footer>
+
     <p>© 2026 Slade Cell - Todos os direitos reservados</p>
 
     <nav>
@@ -50,6 +59,11 @@
         <a href="contato.html">Contato</a>
         <a href="carrinho.html">Carrinho</a>
     </nav>
+
 </footer>
+
+<script src="script.js"></script>
+
 </body>
+
 </html>
